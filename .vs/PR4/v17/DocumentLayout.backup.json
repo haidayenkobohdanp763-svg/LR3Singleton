@@ -1,0 +1,107 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VisualStudioProjects\\LR\\\u041A\u041F\u0417\\PR4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{25359576-BAA9-4AB2-96B9-A10817F1813A}|..\\..\\Exam\\Exam.csproj|d:\\visualstudioprojects\\lr\\exam\\documentsaver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25359576-BAA9-4AB2-96B9-A10817F1813A}|..\\..\\Exam\\Exam.csproj|d:\\visualstudioprojects\\lr\\exam\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25359576-BAA9-4AB2-96B9-A10817F1813A}|..\\..\\Exam\\Exam.csproj|d:\\visualstudioprojects\\lr\\exam\\dbmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25359576-BAA9-4AB2-96B9-A10817F1813A}|..\\..\\Exam\\Exam.csproj|d:\\visualstudioprojects\\lr\\exam\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25359576-BAA9-4AB2-96B9-A10817F1813A}|..\\..\\Exam\\Exam.csproj|d:\\visualstudioprojects\\lr\\exam\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DocumentSaver.cs",
+              "DocumentMoniker": "D:\\VisualStudioProjects\\LR\\Exam\\DocumentSaver.cs",
+              "RelativeDocumentMoniker": "..\\..\\Exam\\DocumentSaver.cs",
+              "ToolTip": "D:\\VisualStudioProjects\\LR\\Exam\\DocumentSaver.cs",
+              "RelativeToolTip": "..\\..\\Exam\\DocumentSaver.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwB4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T10:25:59.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Logger.cs",
+              "DocumentMoniker": "D:\\VisualStudioProjects\\LR\\Exam\\Logger.cs",
+              "RelativeDocumentMoniker": "..\\..\\Exam\\Logger.cs",
+              "ToolTip": "D:\\VisualStudioProjects\\LR\\Exam\\Logger.cs",
+              "RelativeToolTip": "..\\..\\Exam\\Logger.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBoAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T20:01:24.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\VisualStudioProjects\\LR\\Exam\\Form1.cs",
+              "RelativeDocumentMoniker": "..\\..\\Exam\\Form1.cs",
+              "ToolTip": "D:\\VisualStudioProjects\\LR\\Exam\\Form1.cs",
+              "RelativeToolTip": "..\\..\\Exam\\Form1.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA4wCAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T18:11:50.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DBManager.cs",
+              "DocumentMoniker": "D:\\VisualStudioProjects\\LR\\Exam\\DBManager.cs",
+              "RelativeDocumentMoniker": "..\\..\\Exam\\DBManager.cs",
+              "ToolTip": "D:\\VisualStudioProjects\\LR\\Exam\\DBManager.cs",
+              "RelativeToolTip": "..\\..\\Exam\\DBManager.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAgwE8AAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T18:06:24.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\VisualStudioProjects\\LR\\Exam\\Form1.cs",
+              "RelativeDocumentMoniker": "..\\..\\Exam\\Form1.cs",
+              "ToolTip": "D:\\VisualStudioProjects\\LR\\Exam\\Form1.cs [Design]",
+              "RelativeToolTip": "..\\..\\Exam\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T18:06:04.019Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
